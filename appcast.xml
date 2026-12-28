@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Stela</title>
+    <item>
+      <title>Stela 1.0.35</title>
+      <pubDate>Mon, 28 Dec 2026 06:46:01 +0000</pubDate>
+      <sparkle:version>59</sparkle:version>
+      <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The latest improvements and fixes.</p>]]></description>
+      <enclosure url="https://github.com/BijaySimkhada/stela-downloads/releases/download/v1.0.35/Stela-1.0.35-59.dmg" length="71000095" type="application/octet-stream" sparkle:edSignature="2cie/TAK9M10UsephZn/3oMU91AVDsneGH+Jp+LLaaNb4bYmCngxY49Bkq6d9WFQ/pcYZGw9FWAZmpG9ZPofCA=="/>
+    </item>
+  </channel>
+</rss>
