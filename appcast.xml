@@ -3,13 +3,13 @@
   <channel>
     <title>Stela</title>
     <item>
-      <title>Stela 1.0.38</title>
-      <pubDate>Wed, 30 Dec 2026 07:37:40 +0000</pubDate>
-      <sparkle:version>62</sparkle:version>
-      <sparkle:shortVersionString>1.0.38</sparkle:shortVersionString>
+      <title>Stela 1.0.39</title>
+      <pubDate>Wed, 30 Dec 2026 08:08:11 +0000</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>The latest improvements and fixes.</p>]]></description>
-      <enclosure url="https://github.com/BijaySimkhada/stela-downloads/releases/download/v1.0.38/Stela-1.0.38-62.dmg" length="70994695" type="application/octet-stream" sparkle:edSignature="XNp41I8vLn4RQ1m2pQbH2Aq8LYZ516FSXEhNFW1G/ASloWsqn6jKBEljjerh33k+zmY/QI0KUO1D9QDdE/AiCw=="/>
+      <enclosure url="https://github.com/BijaySimkhada/stela-downloads/releases/download/v1.0.39/Stela-1.0.39-63.dmg" length="71002383" type="application/octet-stream" sparkle:edSignature="Oz5vjvWlLHAh/7Q4jADKxpVl1Ue9zrsf7YxJZ5f+QiJN+Eh442KCF9Kq52CN9h7amYH3CjeEC4OuTF0l1QrqCg=="/>
     </item>
   </channel>
 </rss>
